@@ -1,9 +1,12 @@
 {
-  "name": "mcp-qdrant-semantic-search",
+  "name": "@iflow-mcp/muhammedehab35-mcp-qdrant-semantic-search",
   "version": "1.0.0",
   "description": "MCP server for semantic search with Qdrant vector database",
   "type": "module",
   "main": "dist/index.js",
+  "bin": {
+    "iflow-mcp-muhammedehab35-mcp-qdrant-semantic-search": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
